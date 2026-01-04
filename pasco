@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<body>
+  <h1>Meine eigene Seite</h1>
+  <p>Das ist mein Link.</p>
+</body>
+</html>
+<!DOCTYPE html>
+<html>
+<body>
+
+<button onclick="openLink()">Link öffnen</button>
+
+<script>
+function openLink() {
+  window.open("https://www.google.de", "_blank");
+}
+</script>
+
+</body>
+</html>
+
+
+<?php
+// IP-Adresse ermitteln
+$ip = $_SERVER['REMOTE_ADDR'];
+
+// Zeit
+$time = date("Y-m-d H:i:s");
+
+// In Datei speichern (Log)
+file_put_contents("ip_log.txt", "$time - $ip\n", FILE_APPEND);
+?>
+
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <title>Willkommen</title>
+</head>
+<body>
+  <p>Diese Seite erfasst deine IP-Adresse zu Demonstrationszwecken.</p>
+</body>
+</html>
